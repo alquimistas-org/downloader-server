@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  downloader-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: downloader-server
+    container_name: downloader-server
+    ports:
+      - "8080:80"
